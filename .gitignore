@@ -1,0 +1,5 @@
+*.key
+*.pem
+*.tfstate*
+.env
+id_*
