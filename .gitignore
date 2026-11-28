@@ -3,3 +3,6 @@
 *.tfstate*
 .env
 id_*
+*.tfvars
+.terraform/
+vault-pass*
