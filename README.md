@@ -1,4 +1,4 @@
-#WIP
+# WIP
 The goal of this project is to record my learning progress on two of my servers. I will demonstrate that I can automate server provisioning and configure a switch.
 
 # HARDWARE:
