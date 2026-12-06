@@ -6,3 +6,4 @@ id_*
 *.tfvars
 .terraform/
 vault-pass*
+*.backup
