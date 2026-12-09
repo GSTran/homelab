@@ -1,0 +1,6 @@
+---
+- name: Apply the base role
+  hosts: all
+  become: true
+  roles:
+    - base

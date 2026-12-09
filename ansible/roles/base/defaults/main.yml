@@ -1,0 +1,21 @@
+base_packages:
+  - chrony
+  - vim-enhanced
+  - tmux
+  - git
+  - curl
+  - wget
+  - rsync
+  - htop
+  - tcpdump
+  - bind-utils
+  - lsof
+  - policycoreutils-python-utils
+base_vm_packages:
+  - qemu-guest-agent
+base_users:
+  - name: ops
+    groups: [wheel]
+    sudo_nopasswd: true
+base_ssh_keys: []
+base_ntp_pool: 2.rocky.pool.ntp.org
