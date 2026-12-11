@@ -1,4 +1,11 @@
 ---
+- name: Add user rocky to group wheel
+  ansible.builtin.user:
+    name: rocky
+    groups: wheel
+    append: true
+    state: present
+
 - name: Install security packages
   ansible.builtin.dnf:
     name: [audit, firewalld, openssh-server]
