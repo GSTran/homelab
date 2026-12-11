@@ -1,0 +1,6 @@
+---
+- name: Apply the hardening role
+  hosts: all
+  become: true
+  roles:
+    - hardening
