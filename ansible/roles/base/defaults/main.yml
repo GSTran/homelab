@@ -17,5 +17,7 @@ base_users:
   - name: ops
     groups: [wheel]
     sudo_nopasswd: true
+  - name: rocky
+    groups: [wheel]
 base_ssh_keys: []
 base_ntp_pool: 2.rocky.pool.ntp.org
