@@ -1,0 +1,1 @@
+hardening_ssh_allow_groups: [wheel,git]
