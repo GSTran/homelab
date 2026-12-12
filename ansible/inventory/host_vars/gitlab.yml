@@ -1,1 +1,3 @@
 hardening_ssh_allow_groups: [wheel,git]
+hardening_firewall_services: [ssh, dhcp, http]
+
